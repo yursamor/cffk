@@ -12,9 +12,9 @@
   "d1_databases": [
     {
       "binding": "DB",
-      "database_name": "cffk_db",
+      "database_name": "cffk",
       "migrations_dir": "database/migrations",
-      // "database_id": "6ccaa772-9379-494a-8548-7a1bb74e30da" // 一键部署必须注释/
+      "database_id": "904c95cf-cf07-4057-aca7-2749b4ef87f4" // 一键部署必须注释/
     }
   ],
   "compatibility_flags": [
